@@ -1,1 +1,21 @@
 
+# Python version: 3.13.18
+# Dependencies for the Stellar Classification Machine Learning Project
+# Used across Q1, Q2 and Q3
+
+# Dataset downloading
+kagglehub==1.0.3
+
+# Data handling and numerical calculations
+pandas==2.2.3
+numpy==2.4.6
+
+# Data visualisation
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Machine learning and data preprocessing
+scikit-learn==1.6.1
+
+# Neural network implementation
+torch==2.14.1+cpu
